@@ -1,0 +1,16 @@
+{
+  "entryFile": "./app.ts",
+  "noImplicitAdditionalProperties": "throw",
+  "controllerPathGlobs": [
+    "src/controllers/**/*.ts"
+  ],
+  "spec": {
+    "basePath": "/api",
+    "outputDirectory": "./generated",
+    "specVersion": 3
+  },
+  "routes": {
+    "routesDir": "./generated",
+    "enabled": false
+  }
+}

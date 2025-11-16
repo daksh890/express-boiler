@@ -1,0 +1,46 @@
+{
+  "name": "poc",
+  "version": "1.0.0",
+  "description": "POC to setup node backend quickly",
+  "license": "ISC",
+  "author": "dux",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsx watch server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "migration:generate": "tsx ./node_modules/typeorm/cli.js migration:generate ./src/migrations/mig -d ./typeorm.config.ts",
+    "migration:run": "tsx ./node_modules/typeorm/cli.js migration:run -d ./typeorm.config.ts",
+    "migration:revert": "tsx ./node_modules/typeorm/cli.js migration:revert -d ./typeorm.config.ts",
+    "swagger": "tsoa spec"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/express": "^5.0.5",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^24.10.1",
+    "@types/pg": "^8.15.6",
+    "@types/swagger-jsdoc": "^6.0.4",
+    "@types/swagger-ui-express": "^4.1.8",
+    "ts-node-dev": "^2.0.0",
+    "tsx": "^4.20.6",
+    "typeorm-ts-node-esm": "^0.3.20",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "class-transformer": "^0.5.1",
+    "class-validator": "^0.14.2",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.16.3",
+    "reflect-metadata": "^0.2.2",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1",
+    "tsoa": "^6.6.0",
+    "typeorm": "^0.3.27"
+  }
+}
